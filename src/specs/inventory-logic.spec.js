@@ -12,6 +12,7 @@ describe("Sorting Validation (UC-1)", () => {
   it('should sort item prices in ascending order when "Price (low to high)" is selected', async () => {
     await InventoryPage.sortBy("Price (low to high)");
     const scrapedPrices = await InventoryPage.getAllPrices();
+    expect(scrapedPrices.length).toBeGreaterThan(0);
     const ascendingOrder = [...scrapedPrices].sort((a, b) => a - b);
     expect(scrapedPrices).toEqual(ascendingOrder);
   });
