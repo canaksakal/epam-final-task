@@ -24,6 +24,25 @@ Locators: XPath (Focus on text-based selection).
 Parametrization: Use Data Provider for the items being added/removed.
 Documentation: Add a README.md explaining the sorting validation logic.
 
+_Ascending Order Explanation:_
+We use sort() method for sorting in JS.
+Sort() method is normally sorting values in string order.
+So we use an arrow function to order as numbers. // sort((a, b) => a - b)
+sort((a, b) => a - b); According the function:
+if a - b = negative -> a comes first in array
+if a - b = pozitive -> b comes first in array
+if a - b = zero -> nothing change
+
+let numbers = [4, 2, 3, 1, 5];
+numbers.sort((a, b) => a - b);
+console.log(numbers); // [1, 2, 3, 4, 5]
+
+## Install Dependencies
+
+```bash
+npm install
+```
+
 ## Run all tests
 
 ```bash
